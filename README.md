@@ -98,3 +98,42 @@ Tasks Completed
 
 Successful implementation of machine learning and time-series forecasting models that predict future cloud resource demand, enabling better planning for infrastructure capacity and operational efficiency.
 
+________________________________________________________________________________
+
+Milestone 4 — Forecast Integration & Capacity Planning
+
+Objective
+
+The goal of this milestone is to operationalize the forecasting models and integrate them into an Azure-based capacity planning workflow for real-time decision making.
+
+Tasks Completed
+
+• Loaded the trained XGBoost forecasting model for real-time demand prediction
+• Generated predicted resource demand values using the model-ready dataset
+• Implemented capacity planning logic to recommend actions such as scale up, maintain, or scale down resources
+• Created automated forecast reports containing predicted demand and recommended actions
+• Visualized actual demand and predicted demand trends for performance analysis
+• Monitored forecast error to evaluate model stability over time
+• Added retraining recommendation logic based on average forecast error
+• Saved final forecast outputs and reports for operational use
+
+📂 Project Files
+
+• forecast_report.csv → Forecast report with predicted demand and recommended actions
+• milestone4_final_output.csv → Final dataset containing predictions, errors, and capacity recommendations
+• xgboost_model.pkl → Saved trained XGBoost model
+• milestone4.ipynb → Forecast integration and capacity planning notebook
+
+🛠 Technologies Used
+
+• Python
+• Pandas
+• NumPy
+• XGBoost
+• Joblib
+• Matplotlib
+
+Output of Milestone 4
+
+A forecast-driven capacity planning system capable of predicting cloud resource demand, generating automated recommendations, monitoring model performance, and supporting Azure infrastructure optimization.
+
