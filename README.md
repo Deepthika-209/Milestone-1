@@ -137,3 +137,61 @@ Output of Milestone 4
 
 A forecast-driven capacity planning system capable of predicting cloud resource demand, generating automated recommendations, monitoring model performance, and supporting Azure infrastructure optimization.
 
+________________________________________________________________________________
+> Deployment
+
+The project has been successfully deployed using Render and FastAPI.
+
+> Live Deployment Link
+
+https://azure-demand-forecasting-capacity-agho.onrender.com
+
+> Swagger UI Documentation
+
+https://azure-demand-forecasting-capacity-agho.onrender.com/docs
+
+> Available API Endpoints
+
+> 1. Home Endpoint
+* Endpoint: `/`
+* Method: GET
+* Purpose: Displays a success message showing that the API is running successfully.
+Example Output:
+```json
+{
+  "message": "Azure Demand Forecast API Running Successfully"
+}
+```
+ > 2. Prediction Endpoint
+* Endpoint: `/predict`
+* Method: POST
+* Purpose: Predicts demand based on CPU usage, memory usage, active users, and storage usage.
+Sample Input:
+```json
+{
+  "cpu_usage": 70,
+  "memory_usage": 60,
+  "active_users": 1500,
+  "storage_usage": 80
+}
+```
+Sample Output:
+```json
+{
+  "predicted_demand": 123.45
+}
+```
+> Technologies Used for Deployment
+
+* FastAPI
+* Uvicorn
+* Render
+* XGBoost
+* Pandas
+* Scikit-learn
+________________________________________________________________________________
+
+
+
+
+
