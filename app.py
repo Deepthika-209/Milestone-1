@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 from fastapi import FastAPI
 from pydantic import BaseModel
 import pandas as pd
@@ -36,7 +35,6 @@ def predict(data: ForecastInput):
     return {
         "predicted_demand": float(prediction[0])
     }
-=======
 from flask import Flask, request, jsonify
 import pandas as pd
 import joblib
@@ -73,4 +71,4 @@ def predict():
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)
->>>>>>> 957b324553fc17dae834b42307cc6f12375f74b6
+
