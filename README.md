@@ -193,7 +193,7 @@ ________________________________________________________________________________
 
 > DASHBOARD DEMO:
 
-- Power BI Dashboard: [View Dashboard Here](https://drive.google.com/file/d/1GR-pqvLhxo4adPYh1_JFirsXDfRuqpJd/view)
+- Power BI Dashboard: [View Dashboard Demo Here](https://drive.google.com/file/d/1GR-pqvLhxo4adPYh1_JFirsXDfRuqpJd/view)
 
 
 
