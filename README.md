@@ -138,7 +138,7 @@ Output of Milestone 4
 A forecast-driven capacity planning system capable of predicting cloud resource demand, generating automated recommendations, monitoring model performance, and supporting Azure infrastructure optimization.
 
 ________________________________________________________________________________
-> Deployment
+> DEPLOYMENT
 
 The project has been successfully deployed using Render and FastAPI.
 
@@ -190,6 +190,11 @@ Sample Output:
 * Pandas
 * Scikit-learn
 ________________________________________________________________________________
+
+> DASHBOARD DEMO:
+
+- Power BI Dashboard: [View Dashboard Here](https://drive.google.com/file/d/1GR-pqvLhxo4adPYh1_JFirsXDfRuqpJd/view)
+
 
 
 
