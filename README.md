@@ -122,7 +122,15 @@ Tasks Completed
 • forecast_report.csv → Forecast report with predicted demand and recommended actions
 • milestone4_final_output.csv → Final dataset containing predictions, errors, and capacity recommendations
 • xgboost_model.pkl → Saved trained XGBoost model
-• milestone4.ipynb → Forecast integration and capacity planning notebook
+• milestone1,2,3,4.ipynb → Combined notebook containing Milestone 1, 2, 3, and 4 implementation
+> Additional Milestone 4 Automation Files
+• retrain_model.py → Retrains the forecasting model using updated data and saves the new model file only if performance improves.
+• scheduler.py → Automates periodic execution of forecasting, monitoring, and retraining tasks
+• monitoring_log.csv → Stores model monitoring metrics such as RMSE, MAE, and directional accuracy over time
+• scheduler_log.txt → Stores scheduler execution logs with timestamps and status of each run
+Note:
+All milestone code is included in a single Colab ipynb for simplicity. Separate Python files (retrain_model.py and scheduler.py) were created specifically to satisfy Milestone 4 automation and retraining requirements.
+
 
 🛠 Technologies Used
 
