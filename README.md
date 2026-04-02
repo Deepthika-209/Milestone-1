@@ -41,12 +41,19 @@ The goal of this milestone is to enrich the cleaned dataset by engineering meani
 > Tasks Completed
 
 • Identified key demand-driving features such as capacity planning, operational spend, reliability score, and economic indicators
+
 • Engineered rolling statistical features (7-day rolling mean and standard deviation) to capture usage trends
+
 • Created lag variables (1-day, 7-day, 14-day) to model temporal dependencies
+
 • Added seasonality indicators including day of week, weekend flag, and quarter
+
 • Detected and flagged demand spikes for anomaly awareness
+
 • Applied categorical encoding for regional and service line variables
+
 • Structured dataset with consistent time granularity and timestamp indexing
+
 • Prepared final model-ready dataset for predictive modeling
 
 > Output of Milestone 2
@@ -82,6 +89,7 @@ Tasks Completed
 > Project Files
 
 • milestone1,2,3.ipynb → Model development and forecasting notebook
+
 • milestone2_model_ready.csv → Feature-engineered dataset from Milestone-2
 
 > Technologies Used
@@ -109,25 +117,42 @@ The goal of this milestone is to operationalize the forecasting models and integ
 Tasks Completed
 
 • Loaded the trained XGBoost forecasting model for real-time demand prediction
+
 • Generated predicted resource demand values using the model-ready dataset
+
 • Implemented capacity planning logic to recommend actions such as scale up, maintain, or scale down resources
+
 • Created automated forecast reports containing predicted demand and recommended actions
+
 • Visualized actual demand and predicted demand trends for performance analysis
+
 • Monitored forecast error to evaluate model stability over time
+
 • Added retraining recommendation logic based on average forecast error
+
 • Saved final forecast outputs and reports for operational use
 
 📂 Project Files
 
 • forecast_report.csv → Forecast report with predicted demand and recommended actions
+
 • milestone4_final_output.csv → Final dataset containing predictions, errors, and capacity recommendations
+
 • xgboost_model.pkl → Saved trained XGBoost model
+
 • milestone1,2,3,4.ipynb → Combined notebook containing Milestone 1, 2, 3, and 4 implementation
+
 > Additional Milestone 4 Automation Files
-• retrain_model.py → Retrains the forecasting model using updated data and saves the new model file only if performance improves.
+
+• retrain_model.py → Retrains the forecasting model using updated data and saves the new model file only if performance 
+improves.
+
 • scheduler.py → Automates periodic execution of forecasting, monitoring, and retraining tasks
+
 • monitoring_log.csv → Stores model monitoring metrics such as RMSE, MAE, and directional accuracy over time
+
 • scheduler_log.txt → Stores scheduler execution logs with timestamps and status of each run
+
 Note:
 All milestone code is included in a single Colab ipynb for simplicity. Separate Python files (retrain_model.py and scheduler.py) were created specifically to satisfy Milestone 4 automation and retraining requirements.
 
